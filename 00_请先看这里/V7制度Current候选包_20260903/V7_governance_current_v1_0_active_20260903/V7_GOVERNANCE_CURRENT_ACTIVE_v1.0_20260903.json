@@ -397,8 +397,8 @@
       "component": "质量标准",
       "filename": "V7质量标准_Current_v1.0候选_董事长可读版_20260902.md",
       "source_path": "G:\\我的云端硬盘\\AI_Investment_System\\00_请先看这里\\V7制度Current候选包_20260903\\V7质量标准_Current_v1.0候选_董事长可读版_20260902.md",
-      "bytes": 15096,
-      "sha256": "D6D1FC14A43667766FBAA9F531394E5DE2CD9D527D9F46EEBD30525C389354EC",
+      "bytes": 23254,
+      "sha256": "ECD2C94B92CB41BE46D53E9C6AC6BBE3E135D7B03409753733CF51E2A8EA5C30",
       "status": "FORMAL_GOVERNANCE_CURRENT_COMPONENT",
       "note": "治理正式Current组成文件；2026-09-11设计文字同步已通过总控独立核查；不等于投资产品、日报、PDF或Release；2026-10-16任务44四制度原位写回一致性已由原终验4读回通过，按授权登记生效；身份闭环再读回另记，不代表产品或整体系通过。",
       "previous_current_record": {
@@ -1950,6 +1950,71 @@
       "trade": false,
       "implementation_acceptance_state": "S5_ACCEPTANCE_PENDING",
       "independent_review_by": "原V7终验4；执行岗不自验放行"
+    },
+    {
+      "task_id": "V7-FOUR-REPORT-READABILITY-FORMAL-INSTALL-20261130-R02",
+      "run_id": "FOUR_REPORT_READABILITY_INSTALL_20261130_R02",
+      "change_type": "FOUR_REPORT_READABILITY_ONLY_EXACT_R02_APPEND",
+      "recorded_UTC": "2026-11-30T14:25:08.582346+00:00",
+      "authority": {
+        "path": "C:\\Users\\localhost\\.codex\\visualizations\\2026\\09\\07\\01a07a41-b3fa-7e53-a1c6-6d36ad7f7d1b\\整改任务清单_20261009\\执行接续_20261130_四报可读性成果写入质量标准\\00_董事长直接固化指示与真实开工边界.json",
+        "sha256": "c31cd421345a3a7610e52d4661ee973e8e25a7ba668ac42f3c287d86e32cf287",
+        "bytes": 4264
+      },
+      "install_order": {
+        "path": "C:\\Users\\localhost\\.codex\\visualizations\\2026\\09\\07\\01a07a41-b3fa-7e53-a1c6-6d36ad7f7d1b\\整改任务清单_20261009\\执行接续_20261130_四报可读性成果写入质量标准\\09_原5签发_四报可读性原件安装与四对象Git工单_R02.json",
+        "sha256": "2264daac78b65200f70481d0f5cd4a74a5b48076e77bd484a0bac64b506e987b",
+        "bytes": 14303
+      },
+      "content_review": {
+        "path": "C:\\Users\\localhost\\.codex\\visualizations\\2026\\08\\30\\01a05288-03ec-7001-a4be-18c3d19bdf5c\\四报可读性条款独核_20261130_R01\\02_R02准确内容独核通过_及本岗固定入口最小接入方案.json",
+        "sha256": "83f10e824694a82a74390cf731374e8ef1f0cad88196b0695649160a1390a269",
+        "bytes": 6994
+      },
+      "signed_clauses": {
+        "path": "C:\\Users\\localhost\\.codex\\visualizations\\2026\\09\\07\\01a07a41-b3fa-7e53-a1c6-6d36ad7f7d1b\\整改任务清单_20261009\\执行接续_20261130_四报可读性成果写入质量标准\\05_四报可读性固定条款_原5准确签稿_R02.md",
+        "sha256": "bdb1c322c1a2f5ab9b3dfc489cccb23d477ccb252a710b4f805f1ef087390847",
+        "bytes": 8156
+      },
+      "signed_structured_policy": {
+        "path": "C:\\Users\\localhost\\.codex\\visualizations\\2026\\09\\07\\01a07a41-b3fa-7e53-a1c6-6d36ad7f7d1b\\整改任务清单_20261009\\执行接续_20261130_四报可读性成果写入质量标准\\06_四报可读性结构化质量政策_R02_待原件登记.json",
+        "sha256": "8419cd477dfd9b02457a76ea7f1c65fbb77d17ff126c3c6a794dad7e107f8934",
+        "bytes": 3437
+      },
+      "four_formal_before": [
+        {
+          "path": "G:\\我的云端硬盘\\AI_Investment_System\\00_请先看这里\\V7制度Current候选包_20260903\\V7质量标准_Current_v1.0候选_董事长可读版_20260902.md",
+          "sha256": "d6d1fc14a43667766fbaa9f531394e5de2cd9d527d9f46eebd30525c389354ec",
+          "bytes": 15096,
+          "EF_BF_BD_count": 0
+        },
+        {
+          "path": "G:\\我的云端硬盘\\AI_Investment_System\\00_请先看这里\\V7制度Current候选包_20260903\\V7_governance_current_v1_0_active_20260903\\V7_GOVERNANCE_CURRENT_ACTIVE_v1.0_20260903.json",
+          "sha256": "ec27897edec5bc6ddc2e6dadff3e537177c410235686ad576e9a5bf02c571f8b",
+          "bytes": 178543,
+          "EF_BF_BD_count": 0
+        },
+        {
+          "path": "G:\\我的云端硬盘\\AI_Investment_System\\00_请先看这里\\★开工必读_主控文件.html",
+          "sha256": "7f9ab1116dfe5b8c8339ca0d5a5144012e2921289876e430a23486a7639c19b4",
+          "bytes": 8634,
+          "EF_BF_BD_count": 0
+        },
+        {
+          "path": "G:\\我的云端硬盘\\AI_Investment_System\\00_请先看这里\\V7制度Current候选包_20260903\\V7_governance_current_v1_0_active_20260903\\V7治理正式Current生效_只看这一页_20260903.html",
+          "sha256": "67ce3d970874993e84d3545459573f41eda16cfc3834200de85a1abc4176f8a9",
+          "bytes": 4517,
+          "EF_BF_BD_count": 0
+        }
+      ],
+      "quality_after": {
+        "path": "G:\\我的云端硬盘\\AI_Investment_System\\00_请先看这里\\V7制度Current候选包_20260903\\V7质量标准_Current_v1.0候选_董事长可读版_20260902.md",
+        "sha256": "ecd2c94b92cb41be46d53e9c6ac6bbe3e135d7b03409753733cf51e2a8ea5c30",
+        "bytes": 23254
+      },
+      "independent_install_review": "PENDING_ORIGINAL4",
+      "formal_release": false,
+      "new_production": false
     }
   ],
   "pending_amendment": null,
@@ -2579,5 +2644,79 @@
     "actual_write_and_independent_review_pending": true,
     "no_new_model_or_risk_rule": true,
     "formal_release": false
-  }
+  },
+  "four_report_readability_current_policy_20261130": {
+    "schema": "V7_FOUR_REPORT_READABILITY_POLICY_20261130",
+    "authority": {
+      "path": "C:\\Users\\localhost\\.codex\\visualizations\\2026\\09\\07\\01a07a41-b3fa-7e53-a1c6-6d36ad7f7d1b\\整改任务清单_20261009\\执行接续_20261130_四报可读性成果写入质量标准\\00_董事长直接固化指示与真实开工边界.json",
+      "sha256": "c31cd421345a3a7610e52d4661ee973e8e25a7ba668ac42f3c287d86e32cf287",
+      "bytes": 4264
+    },
+    "approved_by_human": true,
+    "applies_to": [
+      "BASELINE_FULL_PRODUCT",
+      "DAILY_DECISION_REPORT",
+      "WEEKLY_REVIEW_REPORT",
+      "MONTHLY_TARGET_REPORT"
+    ],
+    "clauses": {
+      "path": "C:\\Users\\localhost\\.codex\\visualizations\\2026\\09\\07\\01a07a41-b3fa-7e53-a1c6-6d36ad7f7d1b\\整改任务清单_20261009\\执行接续_20261130_四报可读性成果写入质量标准\\05_四报可读性固定条款_原5准确签稿_R02.md",
+      "sha256": "bdb1c322c1a2f5ab9b3dfc489cccb23d477ccb252a710b4f805f1ef087390847",
+      "bytes": 8156
+    },
+    "reader_samples": [
+      {
+        "path": "C:\\Users\\localhost\\.codex\\visualizations\\2026\\09\\14\\01a09dce-fe0b-7e30-a18f-8cb71e96e55c\\V7_清单恢复制作_20261018\\JP30_READER_R13_20261130_R01\\candidate_04\\01_11月30日收盘日报_先看这份.pdf",
+        "sha256": "5ed748e3bfe89fa8e5110f2d38d07702469ae9c2d1a00ef45985fab212f2af93",
+        "bytes": 230583
+      },
+      {
+        "path": "C:\\Users\\localhost\\.codex\\visualizations\\2026\\09\\14\\01a09dce-fe0b-7e30-a18f-8cb71e96e55c\\V7_清单恢复制作_20261018\\JP30_READER_R13_20261130_R01\\candidate_04\\02_11月30日收盘日报_详细依据.pdf",
+        "sha256": "eec605a0a70edc10a2a3675bf91dc88feee08279b2adadb5dd67f04d89c6568a",
+        "bytes": 1460688
+      }
+    ],
+    "first_screen_user_decision_required": true,
+    "plain_concrete_language_required": true,
+    "no_duplicate_explanation": true,
+    "full_blueprint_coverage_unchanged": true,
+    "main_and_evidence_separation_without_missing_content": true,
+    "wording_changes_require_meaning_equivalence_review": true,
+    "native_mobile_layout_no_font_or_chart_shrink": true,
+    "page_count_hard_cap": null,
+    "daily_priority_actions_max_inherited": 3,
+    "literal_duini_suffix_required": false,
+    "twelve_questions_coverage_required": true,
+    "twelve_question_qa_body_required": false,
+    "final_exact_artifact_review_required": true,
+    "no_keyword_only_semantic_gate": true,
+    "AI_review_not_proof_of_reader_understanding": true,
+    "physical_device_status_requires_actual_evidence": true,
+    "new_models_risk_limits_permissions_budget_schedule_or_release": false,
+    "superseded_slice": "仅10月31日逐栏强制重复对你标签及旧v3作为唯一后续呈现样张；影响与下一步的实质要求保留。",
+    "new_report_production": false,
+    "monthly_coverage_period_and_actual_cutoff_required": true,
+    "monthly_event_triggered_reassessment_inherited": true,
+    "unfinished_month_must_not_claim_full_month_result": true,
+    "formal_rule_written": true,
+    "scope": "FOUR_REPORT_QUALITY_RULE_NOT_PRODUCT_ACCEPTANCE",
+    "actual_quality_source": {
+      "path": "G:\\我的云端硬盘\\AI_Investment_System\\00_请先看这里\\V7制度Current候选包_20260903\\V7质量标准_Current_v1.0候选_董事长可读版_20260902.md",
+      "sha256": "ecd2c94b92cb41be46d53e9c6ac6bbe3e135d7b03409753733cf51e2a8ea5c30",
+      "bytes": 23254
+    },
+    "applied_at_UTC": "2026-11-30T14:25:08.582346+00:00",
+    "applied_at_JST": "2026-11-30T23:25:08.582346+09:00",
+    "content_review_receipt": {
+      "path": "C:\\Users\\localhost\\.codex\\visualizations\\2026\\08\\30\\01a05288-03ec-7001-a4be-18c3d19bdf5c\\四报可读性条款独核_20261130_R01\\02_R02准确内容独核通过_及本岗固定入口最小接入方案.json",
+      "sha256": "83f10e824694a82a74390cf731374e8ef1f0cad88196b0695649160a1390a269",
+      "bytes": 6994
+    },
+    "install_workorder": {
+      "path": "C:\\Users\\localhost\\.codex\\visualizations\\2026\\09\\07\\01a07a41-b3fa-7e53-a1c6-6d36ad7f7d1b\\整改任务清单_20261009\\执行接续_20261130_四报可读性成果写入质量标准\\09_原5签发_四报可读性原件安装与四对象Git工单_R02.json",
+      "sha256": "2264daac78b65200f70481d0f5cd4a74a5b48076e77bd484a0bac64b506e987b",
+      "bytes": 14303
+    }
+  },
+  "current_readability_policy_pointer": "/four_report_readability_current_policy_20261130"
 }
