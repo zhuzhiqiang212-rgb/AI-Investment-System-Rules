@@ -10,8 +10,8 @@
       "component": "制度总表",
       "filename": "V7制度Current总表_v1.0正式候选_董事长大白话_20260903.md",
       "source_path": "G:\\我的云端硬盘\\AI_Investment_System\\00_请先看这里\\V7制度Current候选包_20260903\\V7制度Current总表_v1.0正式候选_董事长大白话_20260903.md",
-      "bytes": 19876,
-      "sha256": "91CE4BD44D89B3D315F7514182A1F7F09CE7BC44FF781D8FBC2DA7D0BF9D8625",
+      "bytes": 20436,
+      "sha256": "8D936BEB0281CBB295395D893A1E2E9D08EB8D8E5E8315A91EF8BF24C77832E1",
       "status": "FORMAL_GOVERNANCE_CURRENT_COMPONENT",
       "note": "治理正式Current组成文件；2026-09-10补充条款已通过总控核查并登记；2026-09-11设计文字同步已通过总控独立核查；不等于投资产品、日报、PDF或Release",
       "origin_source_path": "C:\\Users\\localhost\\.codex\\.chatgpt-projects\\g-p-6a720ba5bb688191812437cb085ed4c7\\V7制度Current总表_v1.0正式候选_董事长大白话_20260903.md",
@@ -2718,5 +2718,51 @@
       "bytes": 14303
     }
   },
-  "current_readability_policy_pointer": "/four_report_readability_current_policy_20261130"
+  "current_readability_policy_pointer": "/four_report_readability_current_policy_20261130",
+  "current_plain_language_execution_edition": {
+    "title": "V7现行制度",
+    "subtitle": "大白话统一执行版",
+    "version": "2026-12-04 R03",
+    "edition_id": "V7-GOVERNANCE-PLAIN-CURRENT-20261204-R03",
+    "files": {
+      "pdf": {
+        "path": "G:\\我的云端硬盘\\AI_Investment_System\\00_请先看这里\\V7制度Current候选包_20260903\\V7现行制度_大白话统一执行版.pdf",
+        "sha256": "8444969be8f6e0607bebf01b6067426f859c436d2f1524761fb59bc6fdd18c72",
+        "bytes": 230664
+      },
+      "html": {
+        "path": "G:\\我的云端硬盘\\AI_Investment_System\\00_请先看这里\\V7制度Current候选包_20260903\\V7现行制度_大白话统一执行版.html",
+        "sha256": "f842d4ff232c5369b94aea6b590c80469895389c10fb964937f4b1d4865947ff",
+        "bytes": 38149
+      },
+      "txt": {
+        "path": "G:\\我的云端硬盘\\AI_Investment_System\\00_请先看这里\\V7制度Current候选包_20260903\\V7现行制度_大白话统一执行版.txt",
+        "sha256": "a251643a0f09f69e0edc304f1f84c5072d6d2560422f489b3298a7147853fb0c",
+        "bytes": 34460
+      }
+    },
+    "accurate_author": {
+      "path": "C:\\Users\\localhost\\.codex\\visualizations\\2026\\09\\07\\01a07a41-b3fa-7e53-a1c6-6d36ad7f7d1b\\整改任务清单_20261009\\执行接续_20261204_现行制度大白话正式汇编\\05_总控准确作者稿_R03_补全期初日终与最大回撤.json",
+      "sha256": "1b85f29fde022c4401b8635c37c07306b365dd1851ca6d10c116245f29c8fb93",
+      "bytes": 41190
+    },
+    "reader_note_authorization": {
+      "path": "C:\\Users\\localhost\\.codex\\visualizations\\2026\\09\\07\\01a07a41-b3fa-7e53-a1c6-6d36ad7f7d1b\\整改任务清单_20261009\\执行接续_20261204_现行制度大白话正式汇编\\07_最终读者版本注记准确签发.json",
+      "sha256": "31ff649e2cd4db68ca65cd168819f88b8108a6085d868f46988ed12957ef89a3",
+      "bytes": 1278
+    },
+    "independent_content_and_reader_review": {
+      "path": "C:\\Users\\localhost\\.codex\\visualizations\\2026\\08\\30\\01a05288-03ec-7001-a4be-18c3d19bdf5c\\现行制度大白话独立核查_20261204_R01\\10_R03最终三格式27页准确实物独立核对通过_正式接入另核.json",
+      "sha256": "ccc8cdf9ef78ed770dbd77167303a4b0ac075a906c85e8574872d1cb20b323f3",
+      "bytes": 6829
+    },
+    "human_authority": {
+      "path": "C:\\Users\\localhost\\.codex\\visualizations\\2026\\09\\07\\01a07a41-b3fa-7e53-a1c6-6d36ad7f7d1b\\整改任务清单_20261009\\执行接续_20261204_现行制度大白话正式汇编\\00_本轮授权来源范围与实际记录.json",
+      "sha256": "c5c273dda092053747c2689a226d02ee820a080a67684f2c3f2a5a564ff20dfc",
+      "bytes": 15478
+    },
+    "precedence_statement": "本版是统一的现行制度阅读和开工入口。原总纲、蓝图等保留作条款追查与程序兼容依据，不与本版并列争谁优先；旧暂停不能盖过后继决定，汇编遗漏也不自动废止有效原条款。程序是否已采用本版逐项实测，不能因文件写好就声称全部接入。",
+    "compatibility": "六正文和目标补充原件保留作条款追查与程序兼容，不另建第二个Current登记；不代表程序全接入或投资产品全合格"
+  },
+  "current_execution_edition_pointer": "/current_plain_language_execution_edition"
 }
