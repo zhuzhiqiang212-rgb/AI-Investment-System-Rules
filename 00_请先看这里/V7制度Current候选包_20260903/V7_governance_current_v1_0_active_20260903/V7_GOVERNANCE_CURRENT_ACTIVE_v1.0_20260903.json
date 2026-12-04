@@ -10,8 +10,8 @@
       "component": "制度总表",
       "filename": "V7制度Current总表_v1.0正式候选_董事长大白话_20260903.md",
       "source_path": "G:\\我的云端硬盘\\AI_Investment_System\\00_请先看这里\\V7制度Current候选包_20260903\\V7制度Current总表_v1.0正式候选_董事长大白话_20260903.md",
-      "bytes": 20436,
-      "sha256": "8D936BEB0281CBB295395D893A1E2E9D08EB8D8E5E8315A91EF8BF24C77832E1",
+      "bytes": 20417,
+      "sha256": "945EDBD474B279308874B884FBA16B5410AE4E2D4F40C8E43B92F49DE16F8B1E",
       "status": "FORMAL_GOVERNANCE_CURRENT_COMPONENT",
       "note": "治理正式Current组成文件；2026-09-10补充条款已通过总控核查并登记；2026-09-11设计文字同步已通过总控独立核查；不等于投资产品、日报、PDF或Release",
       "origin_source_path": "C:\\Users\\localhost\\.codex\\.chatgpt-projects\\g-p-6a720ba5bb688191812437cb085ed4c7\\V7制度Current总表_v1.0正式候选_董事长大白话_20260903.md",
@@ -73,8 +73,8 @@
       "component": "制度总纲",
       "filename": "V7制度总纲_Current_v1.0正式候选_董事长可读版_20260902.md",
       "source_path": "G:\\我的云端硬盘\\AI_Investment_System\\00_请先看这里\\V7制度Current候选包_20260903\\V7制度总纲_Current_v1.0正式候选_董事长可读版_20260902.md",
-      "bytes": 19918,
-      "sha256": "B33985E5FF74DDE62FC0FB34FF4CCA8C5172F5F892719DEE3DCA3F0042C23F9C",
+      "bytes": 24831,
+      "sha256": "E46A8D45E77186F83AD78EC771419855460BB1817F622B7DC6C2E378BBA6266A",
       "status": "FORMAL_GOVERNANCE_CURRENT_COMPONENT",
       "note": "治理正式Current组成文件；2026-09-11设计文字同步已通过总控独立核查；不等于投资产品、日报、PDF或Release；2026-10-16任务44四制度原位写回一致性已由原终验4读回通过，按授权登记生效；身份闭环再读回另记，不代表产品或整体系通过。",
       "previous_current_record": {
@@ -215,8 +215,8 @@
       "component": "蓝图",
       "filename": "V7蓝图_Current_v1.0候选_补充完整董事长版_20260903.md",
       "source_path": "G:\\我的云端硬盘\\AI_Investment_System\\00_请先看这里\\V7制度Current候选包_20260903\\V7蓝图_Current_v1.0候选_补充完整董事长版_20260903.md",
-      "bytes": 25584,
-      "sha256": "E04B3DC7E011D88F1389D329580FA32E5B71B8594451A4764AEAD63A42092BC8",
+      "bytes": 29327,
+      "sha256": "7536C86E5FEF3A4AD214A265D827BC43A9501BF8E7F2B12F3A10CEB884B06537",
       "status": "FORMAL_GOVERNANCE_CURRENT_COMPONENT",
       "note": "治理正式Current组成文件；2026-09-11设计文字同步已通过总控独立核查；不等于投资产品、日报、PDF或Release；2026-10-16任务44四制度原位写回一致性已由原终验4读回通过，按授权登记生效；身份闭环再读回另记，不代表产品或整体系通过。",
       "previous_current_record": {
@@ -357,8 +357,8 @@
       "component": "生产流程",
       "filename": "V7生产流程_Current_v1.0候选_董事长可读版_20260902.md",
       "source_path": "G:\\我的云端硬盘\\AI_Investment_System\\00_请先看这里\\V7制度Current候选包_20260903\\V7生产流程_Current_v1.0候选_董事长可读版_20260902.md",
-      "bytes": 12020,
-      "sha256": "B00753B8562412CA381E02A8BC13116EF183CFB6F4289B6168BA9E754D50D601",
+      "bytes": 13288,
+      "sha256": "85C748B7023B8B86D07F104AB10513B828570C02F1F677F873F6077551E73584",
       "status": "FORMAL_GOVERNANCE_CURRENT_COMPONENT",
       "note": "治理正式Current组成文件；2026-09-11设计文字同步已通过总控独立核查；不等于投资产品、日报、PDF或Release",
       "before_approved_migration_20261030": {
@@ -397,8 +397,8 @@
       "component": "质量标准",
       "filename": "V7质量标准_Current_v1.0候选_董事长可读版_20260902.md",
       "source_path": "G:\\我的云端硬盘\\AI_Investment_System\\00_请先看这里\\V7制度Current候选包_20260903\\V7质量标准_Current_v1.0候选_董事长可读版_20260902.md",
-      "bytes": 23254,
-      "sha256": "ECD2C94B92CB41BE46D53E9C6AC6BBE3E135D7B03409753733CF51E2A8EA5C30",
+      "bytes": 24282,
+      "sha256": "B5EA9A03E2AF58E6EE3B2BC80AC2E84644EE93D74CC54BFE9A269D660A9E1D25",
       "status": "FORMAL_GOVERNANCE_CURRENT_COMPONENT",
       "note": "治理正式Current组成文件；2026-09-11设计文字同步已通过总控独立核查；不等于投资产品、日报、PDF或Release；2026-10-16任务44四制度原位写回一致性已由原终验4读回通过，按授权登记生效；身份闭环再读回另记，不代表产品或整体系通过。",
       "previous_current_record": {
@@ -539,8 +539,8 @@
       "component": "生产材料入口",
       "filename": "V7生产材料入口_Current_v1.0候选_董事长可读版_20260902.md",
       "source_path": "G:\\我的云端硬盘\\AI_Investment_System\\00_请先看这里\\V7制度Current候选包_20260903\\V7生产材料入口_Current_v1.0候选_董事长可读版_20260902.md",
-      "bytes": 7497,
-      "sha256": "71C150B489907BE55C943BF972667BBDDD64649731B78E26C84FA0963BE43CAF",
+      "bytes": 7878,
+      "sha256": "37521984A31A2635B0133F56BEB54031151136A8CC12B7F1D9FB6720A042E82A",
       "status": "FORMAL_GOVERNANCE_CURRENT_COMPONENT",
       "note": "治理正式Current组成文件；2026-09-11设计文字同步已通过总控独立核查；不等于投资产品、日报、PDF或Release",
       "before_approved_migration_20261030": {
@@ -579,8 +579,8 @@
       "component": "周期产品蓝图",
       "filename": "V7周期产品蓝图_Current_v1.0候选_董事长可读版_20260903.md",
       "source_path": "G:\\我的云端硬盘\\AI_Investment_System\\00_请先看这里\\V7制度Current候选包_20260903\\V7周期产品蓝图_Current_v1.0候选_董事长可读版_20260903.md",
-      "bytes": 19369,
-      "sha256": "C24B6BC7A78C1E65F0C869D3068191ACF2F43B794DBA817BFA8247498365827B",
+      "bytes": 23167,
+      "sha256": "241DF513F98F9FA26AAE86418F82A4484BA30B30DBAD7718247A284E5857F4E8",
       "status": "FORMAL_GOVERNANCE_CURRENT_COMPONENT",
       "note": "治理正式Current组成文件；2026-09-11设计文字同步已通过总控独立核查；不等于投资产品、日报、PDF或Release；2026-10-09§1已授权补充，正文Current v1.1，本次§1条文与登记同步已由终验4定点核查并由总控查收（仅治理；投资内容仍待核），非执行岗独立终验，source_path及B过渡身份不变；2026-10-10本轮用户明示授权§1一段/§6两段最小补充与既有质量§4–6引用；终验4独立文字/业务核查准许原流程同步，实际原件/登记落点待独立读回；不改生产、Release、交易及B过渡身份；2026-10-16任务44四制度原位写回一致性已由原终验4读回通过，按授权登记生效；身份闭环再读回另记，不代表产品或整体系通过。",
       "version": "Current v1.3",
@@ -828,8 +828,8 @@
       "component": "目标与学习管理补充条款",
       "filename": "V7目标与学习管理补充条款_20260910.html",
       "source_path": "G:\\我的云端硬盘\\AI_Investment_System\\00_请先看这里\\V7制度Current候选包_20260903\\V7目标与学习管理补充条款_20260910.html",
-      "bytes": 8202,
-      "sha256": "4DCB6B245446F655BB1995B0B3A3FB3897BB1D5B611F21BA7261E43CCD10F1A2",
+      "bytes": 12098,
+      "sha256": "2DA93B268D999C20199E97843E0D01728E9D9978ABBBD9861E436B65F1DBAF0B",
       "status": "FORMAL_GOVERNANCE_CURRENT_SUPPLEMENT_REGISTERED_CONTROLLER_REVIEW_PASSED",
       "note": "2026-09-10补充条款已通过总控核查并登记；业务条文未改；不修改收益程序，不恢复生产，不等于投资产品、日报、PDF或Release",
       "origin_source_path": "G:\\我的云端硬盘\\AI_Investment_System\\output\\repair_candidates\\2026-09-10\\V7目标与学习管理补充条款_总控定稿.html",
@@ -2720,49 +2720,365 @@
   },
   "current_readability_policy_pointer": "/four_report_readability_current_policy_20261130",
   "current_plain_language_execution_edition": {
-    "title": "V7现行制度",
-    "subtitle": "大白话统一执行版",
-    "version": "2026-12-04 R03",
-    "edition_id": "V7-GOVERNANCE-PLAIN-CURRENT-20261204-R03",
+    "title": "现行制度逐项核对表",
+    "subtitle": "先看五项纠正，再按各类原资产查条款",
+    "version": "2026-12-04 修订 R07",
+    "edition_id": "V7-GOVERNANCE-CLAUSE-CHECK-20261204-R07",
     "files": {
       "pdf": {
         "path": "G:\\我的云端硬盘\\AI_Investment_System\\00_请先看这里\\V7制度Current候选包_20260903\\V7现行制度_大白话统一执行版.pdf",
-        "sha256": "8444969be8f6e0607bebf01b6067426f859c436d2f1524761fb59bc6fdd18c72",
-        "bytes": 230664
+        "sha256": "0fd1b804fba38b74fead71ac7c34dcc1c1460169a69d2ae682633fdc845b7878",
+        "bytes": 341179
       },
       "html": {
         "path": "G:\\我的云端硬盘\\AI_Investment_System\\00_请先看这里\\V7制度Current候选包_20260903\\V7现行制度_大白话统一执行版.html",
-        "sha256": "f842d4ff232c5369b94aea6b590c80469895389c10fb964937f4b1d4865947ff",
-        "bytes": 38149
+        "sha256": "b0a77880e200009b415267248cd34509fd0bbd09c67c2315d707cb033abf54ba",
+        "bytes": 99431
       },
       "txt": {
         "path": "G:\\我的云端硬盘\\AI_Investment_System\\00_请先看这里\\V7制度Current候选包_20260903\\V7现行制度_大白话统一执行版.txt",
-        "sha256": "a251643a0f09f69e0edc304f1f84c5072d6d2560422f489b3298a7147853fb0c",
-        "bytes": 34460
+        "sha256": "5e12524a512d7a4c2ac7225e1f020208696cb7033658cc217ae8f12784daf271",
+        "bytes": 65395
       }
     },
     "accurate_author": {
-      "path": "C:\\Users\\localhost\\.codex\\visualizations\\2026\\09\\07\\01a07a41-b3fa-7e53-a1c6-6d36ad7f7d1b\\整改任务清单_20261009\\执行接续_20261204_现行制度大白话正式汇编\\05_总控准确作者稿_R03_补全期初日终与最大回撤.json",
-      "sha256": "1b85f29fde022c4401b8635c37c07306b365dd1851ca6d10c116245f29c8fb93",
-      "bytes": 41190
+      "path": "C:\\Users\\localhost\\.codex\\visualizations\\2026\\09\\07\\01a07a41-b3fa-7e53-a1c6-6d36ad7f7d1b\\整改任务清单_20261009\\执行接续_20261204_五点纠正与制度逐项核对\\08_总控逐项核对作者稿_R07_明确既有上午日报安排.json",
+      "sha256": "c81e4ead777ac6a93842ac128464a24e6124af6bce088842f126a1f3fe3c46da",
+      "bytes": 131722
     },
-    "reader_note_authorization": {
-      "path": "C:\\Users\\localhost\\.codex\\visualizations\\2026\\09\\07\\01a07a41-b3fa-7e53-a1c6-6d36ad7f7d1b\\整改任务清单_20261009\\执行接续_20261204_现行制度大白话正式汇编\\07_最终读者版本注记准确签发.json",
-      "sha256": "31ff649e2cd4db68ca65cd168819f88b8108a6085d868f46988ed12957ef89a3",
-      "bytes": 1278
+    "accurate_source_scope": {
+      "path": "C:\\Users\\localhost\\.codex\\visualizations\\2026\\09\\07\\01a07a41-b3fa-7e53-a1c6-6d36ad7f7d1b\\整改任务清单_20261009\\执行接续_20261204_五点纠正与制度逐项核对\\09_原资产准确修订与接入范围_R07_含常态时序澄清.json",
+      "sha256": "93d724227eb9ab20cf31ad24ea06ca985be696ccf6d343a829469f6f4c8ae6b6",
+      "bytes": 37477
     },
-    "independent_content_and_reader_review": {
-      "path": "C:\\Users\\localhost\\.codex\\visualizations\\2026\\08\\30\\01a05288-03ec-7001-a4be-18c3d19bdf5c\\现行制度大白话独立核查_20261204_R01\\10_R03最终三格式27页准确实物独立核对通过_正式接入另核.json",
-      "sha256": "ccc8cdf9ef78ed770dbd77167303a4b0ac075a906c85e8574872d1cb20b323f3",
-      "bytes": 6829
+    "reader_presentation_authority": {
+      "path": "C:\\Users\\localhost\\.codex\\visualizations\\2026\\09\\14\\01a09dce-fe0b-7e30-a18f-8cb71e96e55c\\V7_清单恢复制作_20261018\\GOVERNANCE_R06_CANDIDATE_20261204_R01\\15_R07_author_binding.json",
+      "sha256": "2cf6d62760cbc37104800e14df3d862340d5ae96d6d06be964dbce9e24531f04",
+      "bytes": 1389
     },
     "human_authority": {
-      "path": "C:\\Users\\localhost\\.codex\\visualizations\\2026\\09\\07\\01a07a41-b3fa-7e53-a1c6-6d36ad7f7d1b\\整改任务清单_20261009\\执行接续_20261204_现行制度大白话正式汇编\\00_本轮授权来源范围与实际记录.json",
-      "sha256": "c5c273dda092053747c2689a226d02ee820a080a67684f2c3f2a5a564ff20dfc",
-      "bytes": 15478
+      "path": "C:\\Users\\localhost\\.codex\\visualizations\\2026\\09\\07\\01a07a41-b3fa-7e53-a1c6-6d36ad7f7d1b\\整改任务清单_20261009\\执行接续_20261204_五点纠正与制度逐项核对\\00_董事长五点原话与本轮准确范围.json",
+      "sha256": "35d888e536fc8b1d8b66d09d9f0ab22efd0d68f1386faae5c6cdc81f7d232b19",
+      "bytes": 4399
     },
-    "precedence_statement": "本版是统一的现行制度阅读和开工入口。原总纲、蓝图等保留作条款追查与程序兼容依据，不与本版并列争谁优先；旧暂停不能盖过后继决定，汇编遗漏也不自动废止有效原条款。程序是否已采用本版逐项实测，不能因文件写好就声称全部接入。",
-    "compatibility": "六正文和目标补充原件保留作条款追查与程序兼容，不另建第二个Current登记；不代表程序全接入或投资产品全合格"
+    "precedence_statement": "本页提供现行条款的统一核对入口。总纲、研究蓝图、周期产品蓝图、质量标准、生产流程、材料入口及各专项资产各自保留正式身份。董事长最新明确决定优先，按日期在受影响原资产登记后继说明；核对入口遗漏不废止原有效条款。",
+    "source_snapshots_at_authoring": [
+      {
+        "id": "S_GEN",
+        "title": "制度总纲",
+        "path": "G:/我的云端硬盘/AI_Investment_System/00_请先看这里/V7制度Current候选包_20260903/V7制度总纲_Current_v1.0正式候选_董事长可读版_20260902.md",
+        "sha256": "b33985e5ff74dde62fc0fb34ff4cca8c5172f5f892719dee3dca3f0042c23f9c",
+        "version_scope": "本轮实际读取的修订前原件；后继修订另明列，不冒充同一字节"
+      },
+      {
+        "id": "S_BLUE",
+        "title": "研究蓝图",
+        "path": "G:/我的云端硬盘/AI_Investment_System/00_请先看这里/V7制度Current候选包_20260903/V7蓝图_Current_v1.0候选_补充完整董事长版_20260903.md",
+        "sha256": "e04b3dc7e011d88f1389d329580fa32e5b71b8594451a4764aead63a42092bc8",
+        "version_scope": "本轮实际读取的修订前原件；后继修订另明列，不冒充同一字节"
+      },
+      {
+        "id": "S_FLOW",
+        "title": "生产流程",
+        "path": "G:/我的云端硬盘/AI_Investment_System/00_请先看这里/V7制度Current候选包_20260903/V7生产流程_Current_v1.0候选_董事长可读版_20260902.md",
+        "sha256": "b00753b8562412ca381e02a8bc13116ef183cfb6f4289b6168ba9e754d50d601",
+        "version_scope": "本轮实际读取的修订前原件；后继修订另明列，不冒充同一字节"
+      },
+      {
+        "id": "S_QUALITY",
+        "title": "质量标准",
+        "path": "G:/我的云端硬盘/AI_Investment_System/00_请先看这里/V7制度Current候选包_20260903/V7质量标准_Current_v1.0候选_董事长可读版_20260902.md",
+        "sha256": "ecd2c94b92cb41be46d53e9c6ac6bbe3e135d7b03409753733cf51e2a8ea5c30",
+        "version_scope": "本轮实际读取的修订前原件；后继修订另明列，不冒充同一字节"
+      },
+      {
+        "id": "S_MATERIALS",
+        "title": "材料入口",
+        "path": "G:/我的云端硬盘/AI_Investment_System/00_请先看这里/V7制度Current候选包_20260903/V7生产材料入口_Current_v1.0候选_董事长可读版_20260902.md",
+        "sha256": "71c150b489907be55c943bf972667bbddd64649731b78e26c84fa0963be43caf",
+        "version_scope": "本轮实际读取的修订前原件；后继修订另明列，不冒充同一字节"
+      },
+      {
+        "id": "S_CYCLE",
+        "title": "周期产品蓝图",
+        "path": "G:/我的云端硬盘/AI_Investment_System/00_请先看这里/V7制度Current候选包_20260903/V7周期产品蓝图_Current_v1.0候选_董事长可读版_20260903.md",
+        "sha256": "c24b6bc7a78c1e65f0c869d3068191acf2f43b794dba817bfa8247498365827b",
+        "version_scope": "本轮实际读取的修订前原件；后继修订另明列，不冒充同一字节"
+      },
+      {
+        "id": "S_GOALS",
+        "title": "目标与学习管理",
+        "path": "G:/我的云端硬盘/AI_Investment_System/00_请先看这里/V7制度Current候选包_20260903/V7目标与学习管理补充条款_20260910.html",
+        "sha256": "4dcb6b245446f655bb1995b0b3a3fb3897bb1d5b611f21ba7261e43ccd10f1a2",
+        "version_scope": "本轮实际读取的修订前原件；后继修订另明列，不冒充同一字节"
+      },
+      {
+        "id": "S_PDCA",
+        "title": "原PDCA记分规则准绳",
+        "path": "G:/我的云端硬盘/AI_Investment_System/00_请先看这里/PDCA记分规则准绳.html",
+        "sha256": "42a1927c9c232c4251576657980c3e7ea57fc9373355c4ac42583abfdc0cd2cb",
+        "version_scope": "本轮实际读取的修订前原件；后继修订另明列，不冒充同一字节"
+      },
+      {
+        "id": "S_OLD_GENERAL",
+        "title": "原体系建设总则",
+        "path": "G:/我的云端硬盘/AI_Investment_System/00_请先看这里/体系建设总则_主心骨世界观证据链.html",
+        "sha256": "fb4564207b89be318759b0a32ec811e9ae798f4538563ffc63df742585872b26",
+        "version_scope": "本轮实际读取的修订前原件；后继修订另明列，不冒充同一字节"
+      },
+      {
+        "id": "S_COST",
+        "title": "常设费用与未清项段末规则",
+        "path": "C:/Users/localhost/.codex/visualizations/2026/09/07/01a07a41-b3fa-7e53-a1c6-6d36ad7f7d1b/整改任务清单_20261009/执行接续_20261028/常设费用与未清项段末规则.json",
+        "sha256": "e34cb4582b45903b5933e5ca277ce41749d941b59b0503391b5a78b21a925c6f",
+        "version_scope": "本轮实际读取的修订前原件；后继修订另明列，不冒充同一字节"
+      },
+      {
+        "id": "S_T1",
+        "title": "防重开变更程序与试点标准",
+        "path": "C:/Users/localhost/.codex/visualizations/2026/09/07/01a07a41-b3fa-7e53-a1c6-6d36ad7f7d1b/整改任务清单_20261009/执行接续_20261112_四项直接确认/T1_变更程序与试点标准_现行原文.txt",
+        "sha256": "d735b548e7e95af0930391e2813e64cb76f37ab235d20aa9f9596b44c1c0cdb2",
+        "version_scope": "本轮实际读取的修订前原件；后继修订另明列，不冒充同一字节"
+      },
+      {
+        "id": "S_USER00",
+        "title": "董事长本次五点纠正",
+        "path": "C:/Users/localhost/.codex/visualizations/2026/09/07/01a07a41-b3fa-7e53-a1c6-6d36ad7f7d1b/整改任务清单_20261009/执行接续_20261204_五点纠正与制度逐项核对/00_董事长五点原话与本轮准确范围.json",
+        "sha256": "35d888e536fc8b1d8b66d09d9f0ab22efd0d68f1386faae5c6cdc81f7d232b19",
+        "version_scope": "本轮实际读取的修订前原件；后继修订另明列，不冒充同一字节"
+      },
+      {
+        "id": "S_R03",
+        "title": "前版准确作者稿（保留条款追查，不证明全篇无遗漏）",
+        "path": "C:/Users/localhost/.codex/visualizations/2026/09/07/01a07a41-b3fa-7e53-a1c6-6d36ad7f7d1b/整改任务清单_20261009/执行接续_20261204_现行制度大白话正式汇编/05_总控准确作者稿_R03_补全期初日终与最大回撤.json",
+        "sha256": "1b85f29fde022c4401b8635c37c07306b365dd1851ca6d10c116245f29c8fb93",
+        "version_scope": "本轮实际读取的修订前原件；后继修订另明列，不冒充同一字节"
+      },
+      {
+        "id": "S_T1_TABLE",
+        "title": "已定事项原表",
+        "path": "C:\\Users\\localhost\\.codex\\visualizations\\2026\\09\\07\\01a07a41-b3fa-7e53-a1c6-6d36ad7f7d1b\\整改任务清单_20261009\\执行接续_20261112_四项直接确认\\T1_已定事项登记表_v1_现行原文.txt",
+        "sha256": "3a70d9079b32f3b97987e08e2cd489091a0ecb102b73cd1bec08c267420c7939",
+        "bytes": 2642
+      },
+      {
+        "id": "S_T1_D10",
+        "title": "11月17日例行三岗回传",
+        "path": "C:\\Users\\localhost\\.codex\\visualizations\\2026\\09\\07\\01a07a41-b3fa-7e53-a1c6-6d36ad7f7d1b\\整改任务清单_20261009\\执行接续_20261112_四项直接确认\\T1_v1_20261117_D10常例回传已批准修订行.json",
+        "sha256": "0f73d6d2a8daf786888585799e23217e92684258232b8ddfcd77bd17a07e7ad9",
+        "bytes": 4286
+      },
+      {
+        "id": "S_NEWREQ",
+        "title": "六条新增要求原话附录",
+        "path": "C:\\Users\\localhost\\.codex\\visualizations\\2026\\09\\07\\01a07a41-b3fa-7e53-a1c6-6d36ad7f7d1b\\整改任务清单_20261009\\执行接续_20261201_基线归位与制度原文核对\\10_新增要求原话附录准确签发.json",
+        "sha256": "d1ee2625fc0b7b1747e858d5a9d2805d666b30e2efe01c36a93c6ad23f5233c1",
+        "bytes": 11448
+      },
+      {
+        "id": "S_CHAT",
+        "title": "本对话直接人类决定",
+        "source_type": "conversation_human",
+        "quotes": [
+          "暂时先停止去信箱找任务",
+          "你暂停对Boone写信，以后我通知再恢复",
+          "今天出正式四报，上一条作废，按这条办",
+          "日报先每天只出上午一份（东京时间9:30），晚上那份停"
+        ],
+        "boundary": "按各自具体上下文；本轮不据此改变实际定时设置。"
+      },
+      {
+        "id": "S_AGENTS",
+        "title": "用户本轮提供的AGENTS.md原文",
+        "source_type": "conversation_user_supplied_project_instructions",
+        "locator": "§5.4 结构化判定、主语指代与模板排除"
+      },
+      {
+        "id": "S_SBI",
+        "title": "SBI证券官方期货/期权API说明",
+        "source_type": "official_web",
+        "url": "https://www.sbisec.co.jp/ETGate/WPLETmgR001Control?OutSide=on&_scpr=intpr%3D210323_fop_serv_rclmdf_bn_01&burl=search_op&cat1=op&cat2=service&dir=service&file=op_service_05.html&getFlg=on",
+        "notice_date": "2026-10-27",
+        "retrieved_date_UTC": "2026-12-04"
+      },
+      {
+        "id": "S_T1_GATE",
+        "title": "段首核对与防重开原文",
+        "path": "C:/Users/localhost/.codex/visualizations/2026/09/07/01a07a41-b3fa-7e53-a1c6-6d36ad7f7d1b/整改任务清单_20261009/执行接续_20261112_四项直接确认/T1_段首核对行与G重开_现行原文.txt",
+        "sha256": "2f350a20da689df3e612d6e46338e030b6acf80588cdebdb588ca2b8b54bcd4d"
+      },
+      {
+        "id": "S_T1_NOV12",
+        "title": "11月12日已批修订",
+        "path": "C:/Users/localhost/.codex/visualizations/2026/09/07/01a07a41-b3fa-7e53-a1c6-6d36ad7f7d1b/整改任务清单_20261009/执行接续_20261112_四项直接确认/T1_v1_20261112已批修订追加记录.json",
+        "sha256": "2ad7f0c02d1481f12e4bf4079375dd57afb8d813a799a5d7df9266a906d60d56"
+      },
+      {
+        "id": "S_SCHEDULE",
+        "title": "生产频次直接人类原话与时序",
+        "path": "C:/Users/localhost/.codex/visualizations/2026/09/07/01a07a41-b3fa-7e53-a1c6-6d36ad7f7d1b/整改任务清单_20261009/执行接续_20261204_五点纠正与制度逐项核对/07_常态生产频次人类原话时序与准确窄修订.json",
+        "sha256": "b25035c2e0f2e87ff25cb2d4e42b2a01bec19be70ca88eff8933814ca1153e10"
+      }
+    ],
+    "source_snapshot_role": "Actual pre-amendment author references, preserved; future installed current hashes recorded in components/identity separately",
+    "inherited_learning_fragments": [
+      {
+        "source_id": "S_OLD_GENERAL",
+        "source_path": "G:/我的云端硬盘/AI_Investment_System/00_请先看这里/体系建设总则_主心骨世界观证据链.html",
+        "source_sha256": "fb4564207b89be318759b0a32ec811e9ae798f4538563ffc63df742585872b26",
+        "title": "原总则§5每日自检",
+        "start_line": 90,
+        "end_line": 91,
+        "exact_excerpt": "## 第五条 · 自我检验（PDCA）\n每日复盘昨日各环力度打分对错，证据链本身随证据迭代；总则也在被检验，不是不可错的教条。",
+        "excerpt_sha256": "a1b7adbeb8d9917777c428c90cca2561610020783f87857e6ed6ae4216a7a5de",
+        "whole_book_promoted_to_Current": false
+      },
+      {
+        "source_id": "S_OLD_GENERAL",
+        "source_path": "G:/我的云端硬盘/AI_Investment_System/00_请先看这里/体系建设总则_主心骨世界观证据链.html",
+        "source_sha256": "fb4564207b89be318759b0a32ec811e9ae798f4538563ffc63df742585872b26",
+        "title": "原总则§12毕业批准边界与每日五建议",
+        "start_line": 135,
+        "end_line": 138,
+        "exact_excerpt": "## 第十二条 · 迭代与毕业规则（2026-07-11 董事长定·钉死不丢）\n生效：2026-07-11。\n一、半自动→全自动不重建：结构一次定死（三层流水线＋判断包接口），变的只是\"多少判断已毕业到自动\"。判断毕业＝某条判断被记分卡盯着、连续判准→经董事长点头升级为\"系统自动判\"；动系统的魂必须董事长点头，不自动毕业。\n二、每日5迭代动作（复盘现算·只建议不自动执行）：①毕业候选（判准的可升级）②回炉（被证伪的重审换尺）③调力度（按今日底气该收该放）④沉淀新规则⑤迭代清单（该改什么·走董事长拍板）。",
+        "excerpt_sha256": "4dee308d0f0c072b2cb60555bf28e019e2b714d5d844b93567b352c37978878e",
+        "whole_book_promoted_to_Current": false
+      },
+      {
+        "source_id": "S_PDCA",
+        "source_path": "G:/我的云端硬盘/AI_Investment_System/00_请先看这里/PDCA记分规则准绳.html",
+        "source_sha256": "42a1927c9c232c4251576657980c3e7ea57fc9373355c4ac42583abfdc0cd2cb",
+        "title": "两层检验与每日结果记分",
+        "start_line": 71,
+        "end_line": 87,
+        "exact_excerpt": "  <h2>核心：PDCA 分两层验（董事长明确要求）</h2>\n  <p>复盘不只看\"判断结果准不准\"，还要看\"我们判断的方法、定的规则本身合不合理\"。<b>规则本身也是可错的、要被持续迭代的对象</b>（呼应体系总则第五条\"总则也在被检验，不是不可错的教条\"）。</p>\n  <div class=\"flow\">\n    <b>第一层 · 结果层</b>：这个判断（如\"国家战略=AI\"）后来被事件证明对没对？<br>\n    <b>第二层 · 规则方法层</b>：我们<b>怎么形成这个判断</b>的方法、<b>给它定的打分规则</b>本身，合不合理？要不要改？\n  </div>\n</div>\n\n<div class=\"sec\">\n  <h2>第一层 · 结果层记分规则</h2>\n  <p><b>每日打分</b>：今天发生的事件，对每个判断投一票——</p>\n  <table>\n    <tr><th>今天的事件对这个判断</th><th>打分</th></tr>\n    <tr><td>支持（事件证明判断成立）</td><td class=\"plus\">+1</td></tr>\n    <tr><td>中性（无相关新事件）</td><td>0</td></tr>\n    <tr><td>证伪（事件推翻判断）</td><td class=\"minus\">−1</td></tr>\n  </table>",
+        "excerpt_sha256": "6317afaaa8d9d8e586d51285167bd1e019bc5f9b9b83d5665d8f496d20d64f84",
+        "whole_book_promoted_to_Current": false
+      },
+      {
+        "source_id": "S_PDCA",
+        "source_path": "G:/我的云端硬盘/AI_Investment_System/00_请先看这里/PDCA记分规则准绳.html",
+        "source_sha256": "42a1927c9c232c4251576657980c3e7ea57fc9373355c4ac42583abfdc0cd2cb",
+        "title": "方法层月季/季年/随时自省",
+        "start_line": 98,
+        "end_line": 110,
+        "exact_excerpt": "<div class=\"layer2\">\n  <h3>第二层 · 规则方法层自省规则（董事长强调·核心）</h3>\n  <p>定期回看\"我们判断的方法、打分的规则\"本身合不合理，防止\"用一套有偏的方法，越来越熟练地打错分还不自知\"。</p>\n  <table>\n    <tr><th>自省项</th><th>问什么</th><th>何时查</th></tr>\n    <tr><td>判断形成方法</td><td>这一环（如国家战略）我们用哪些指标、什么逻辑推出判断？抓对关键了吗？</td><td>月/季</td></tr>\n    <tr><td>打分标准</td><td>我们定的\"什么算支持/证伪\"，标准合理吗？会不会一直误判？</td><td>月/季</td></tr>\n    <tr><td>确定性阈值</td><td>\"连续几天支持才升级\"这个阈值，太松还是太紧？</td><td>季/年</td></tr>\n    <tr><td>规则迭代</td><td>发现不合理 → 改规则 → 记录为什么改（规则也进版本管理）</td><td>随时发现随时提</td></tr>\n  </table>\n  <p class=\"hl\">铁律：规则不是定了就永不变。规则本身也进PDCA、也被迭代。改规则要记录理由、董事长确认。</p>\n</div>\n",
+        "excerpt_sha256": "039b401b29fa4a6440dfe81648cff69998dd859d1275cd40fd4715b13e2c934b",
+        "whole_book_promoted_to_Current": false
+      },
+      {
+        "source_id": "S_PDCA",
+        "source_path": "G:/我的云端硬盘/AI_Investment_System/00_请先看这里/PDCA记分规则准绳.html",
+        "source_sha256": "42a1927c9c232c4251576657980c3e7ea57fc9373355c4ac42583abfdc0cd2cb",
+        "title": "多尺度复盘",
+        "start_line": 121,
+        "end_line": 132,
+        "exact_excerpt": "<div class=\"sec\">\n  <h2>多尺度复盘（各尺度都跑这套规则）</h2>\n  <table>\n    <tr><th>尺度</th><th>看什么</th></tr>\n    <tr><td>日</td><td>今天各判断打了几分、持仓动作对没对</td></tr>\n    <tr><td>周</td><td>本周累计分、哪些判断在夯实/动摇、决策命中率</td></tr>\n    <tr><td>月</td><td>确定性升降级的判断、<b>+第二层：判断方法/规则合理吗</b></td></tr>\n    <tr><td>季</td><td>证据链骨架要不要调、<b>+确定性阈值合理吗</b></td></tr>\n    <tr><td>年</td><td>全年判断准确率、决策质量趋势、<b>+总则/规则要不要迭代</b></td></tr>\n  </table>\n</div>\n",
+        "excerpt_sha256": "864035fff055f1b07f868e8cb3d9687dadf8346413e115b75a92265365b26f38",
+        "whole_book_promoted_to_Current": false
+      },
+      {
+        "source_id": "S_PDCA",
+        "source_path": "G:/我的云端硬盘/AI_Investment_System/00_请先看这里/PDCA记分规则准绳.html",
+        "source_sha256": "42a1927c9c232c4251576657980c3e7ea57fc9373355c4ac42583abfdc0cd2cb",
+        "title": "仅高把握判断被证伪率超过10%的方法自省触发",
+        "start_line": 143,
+        "end_line": 143,
+        "exact_excerpt": "    <tr><td>\"高把握还打脸\"率</td><td class=\"hl\">&lt; 10%</td><td>标\"高\"确定性的判断里被证伪的占比；超10%触发第二层规则自省</td></tr>",
+        "excerpt_sha256": "212f9b20138913cc2d11bbdaac994fc1ced0a15723bc31ca6289d86947fdf1eb",
+        "whole_book_promoted_to_Current": false
+      }
+    ],
+    "T1_D02_dated_successor": {
+      "path": "C:\\Users\\localhost\\.codex\\visualizations\\2026\\09\\07\\01a07a41-b3fa-7e53-a1c6-6d36ad7f7d1b\\整改任务清单_20261009\\执行接续_20261112_四项直接确认\\T1_v1_20261204_D02目标账户与参考核算已批准修订行.json",
+      "sha256": "edab9333fd8832de7854ab2c25aae3eee7718e6968e14cc222e34a2dc77a5cce",
+      "bytes": 3064
+    },
+    "independent_reader_and_install_diff_review": {
+      "status": "ACTUAL_ORIGINAL4_SCOPED_RECEIPTS_BOUND_NOT_INSTALL_AUTHORITY",
+      "receipts": [
+        {
+          "id": "ORIGINAL4_FINAL_R07_V3",
+          "file": {
+            "path": "C:\\Users\\localhost\\.codex\\visualizations\\2026\\08\\30\\01a05288-03ec-7001-a4be-18c3d19bdf5c\\R07技术候选与G13差异独核_20261204_R01\\11_原4_R07三格式68页与v3准确安装范围独核回执.json",
+            "sha256": "56108d817084f63895027c97db767429c16a90453496cb6d398800ae0ea0c64b",
+            "bytes": 50503
+          }
+        }
+      ],
+      "actual_structured_decisions": [
+        {
+          "receipt_id": "ORIGINAL4_FINAL_R07_V3",
+          "pointer": "/conclusion",
+          "value": "PASS_EXACT_R07_READER_AND_V3_LOCAL_DIFF_REVIEW_ONLY_PENDING_RECEIPT_BINDING_AND_ORIGINAL5_INSTALL_SIGNATURE",
+          "outcome": "SCOPED_PASS"
+        }
+      ],
+      "validated_identity_assertions": [
+        {
+          "receipt_id": "ORIGINAL4_FINAL_R07_V3",
+          "pointer": "/accurate_install_plan/sha256",
+          "expected_key": "plan.sha256",
+          "actual": "82550d47bc495c181f4eb9c27955f3b00a702ffb011336f8ce21645d1f99fb6b"
+        },
+        {
+          "receipt_id": "ORIGINAL4_FINAL_R07_V3",
+          "pointer": "/accurate_R07_author/sha256",
+          "expected_key": "author.sha256",
+          "actual": "c81e4ead777ac6a93842ac128464a24e6124af6bce088842f126a1f3fe3c46da"
+        },
+        {
+          "receipt_id": "ORIGINAL4_FINAL_R07_V3",
+          "pointer": "/accurate_R07_source_scope/sha256",
+          "expected_key": "scope.sha256",
+          "actual": "93d724227eb9ab20cf31ad24ea06ca985be696ccf6d343a829469f6f4c8ae6b6"
+        },
+        {
+          "receipt_id": "ORIGINAL4_FINAL_R07_V3",
+          "pointer": "/accurate_reader_files/pdf/sha256",
+          "expected_key": "reader.pdf.sha256",
+          "actual": "0fd1b804fba38b74fead71ac7c34dcc1c1460169a69d2ae682633fdc845b7878"
+        },
+        {
+          "receipt_id": "ORIGINAL4_FINAL_R07_V3",
+          "pointer": "/accurate_reader_files/pdf/bytes",
+          "expected_key": "reader.pdf.bytes",
+          "actual": 341179
+        },
+        {
+          "receipt_id": "ORIGINAL4_FINAL_R07_V3",
+          "pointer": "/accurate_reader_files/html/sha256",
+          "expected_key": "reader.html.sha256",
+          "actual": "b0a77880e200009b415267248cd34509fd0bbd09c67c2315d707cb033abf54ba"
+        },
+        {
+          "receipt_id": "ORIGINAL4_FINAL_R07_V3",
+          "pointer": "/accurate_reader_files/html/bytes",
+          "expected_key": "reader.html.bytes",
+          "actual": 99431
+        },
+        {
+          "receipt_id": "ORIGINAL4_FINAL_R07_V3",
+          "pointer": "/accurate_reader_files/txt/sha256",
+          "expected_key": "reader.txt.sha256",
+          "actual": "5e12524a512d7a4c2ac7225e1f020208696cb7033658cc217ae8f12784daf271"
+        },
+        {
+          "receipt_id": "ORIGINAL4_FINAL_R07_V3",
+          "pointer": "/accurate_reader_files/txt/bytes",
+          "expected_key": "reader.txt.bytes",
+          "actual": 65395
+        }
+      ],
+      "coverage_method": "Pinned exact plan SHA or all13G plus twoCurrent candidate hashes resolve author/scope/three reader bytes through immutable verified reference graph; no demand for redundant receipt fields",
+      "controller_confirmed_review_scope": [
+        "FINAL_READER",
+        "INSTALL_CANDIDATE_DIFFS"
+      ],
+      "executor_self_acceptance": false,
+      "formal_install_authorized_by_binding": false
+    },
+    "compatibility": "各原制度及专项资产各自保留正式身份；不代表全程序接入、四报合格或Release"
   },
   "current_execution_edition_pointer": "/current_plain_language_execution_edition"
 }
