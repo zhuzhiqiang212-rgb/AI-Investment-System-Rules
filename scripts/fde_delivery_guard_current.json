@@ -1,0 +1,49 @@
+{
+  "schema": "V7_FDE_GUARD_MODULE_REGISTRY_V2",
+  "module_set": "V2_R03_EXACT_LOCAL_CURRENT_CALLING_PROTOCOL",
+  "modules": [
+    {
+      "path": "G:\\我的云端硬盘\\AI_Investment_System\\scripts\\fde_delivery_guard.py",
+      "sha256": "5c214d385954ab74a92fff085cb4f08ecd7f96390cd6205749da775386b57e92",
+      "bytes": 27623
+    },
+    {
+      "path": "G:\\我的云端硬盘\\AI_Investment_System\\scripts\\fde_current_adoption.py",
+      "sha256": "30d262d7ffec0f50b5248bd543ef79d29ac9d27b07eaf94ec9b26ce339c4e1dd",
+      "bytes": 14659
+    },
+    {
+      "path": "G:\\我的云端硬盘\\AI_Investment_System\\scripts\\fde_current_entry.js",
+      "sha256": "9c4c3f8ba55dc92e3c00975ec0ffd3fc3d4130520d4766f790a9b16ec9237c63",
+      "bytes": 3585
+    }
+  ],
+  "current_adapter_allowed_pointers": [
+    "/current_controller_governance_20261112/mandatory_at_segment_start/3/sha256",
+    "/current_controller_governance_20261112/mandatory_at_segment_start/3/bytes",
+    "/management_controls/fde_delivery_guard"
+  ],
+  "covered_route": "functions.exec executeFDECurrent -> actual read_thread -> exact local Current adapter -> structured recovery writer",
+  "scope_authority": {
+    "path": "C:\\Users\\localhost\\.codex\\visualizations\\2026\\09\\07\\01a07a41-b3fa-7e53-a1c6-6d36ad7f7d1b\\整改任务清单_20261009\\执行接续_20261204_FDE交付闸施工\\06_原5续签_故障恢复与首个实际接入用途.json",
+    "sha256": "6f6ca133c65edf3f6eacd1a1ca7958e0d80286e3c4cbe298536fdbd6db111753",
+    "bytes": 3479
+  },
+  "independent_core_review": {
+    "path": "C:\\Users\\localhost\\.codex\\visualizations\\2026\\08\\30\\01a05288-03ec-7001-a4be-18c3d19bdf5c\\FDE_R03回执修复独核_20261204_R01\\04_原4_R03冻结库限定独核通过_未正式启用.json",
+    "sha256": "a48af40d699c2e2e54cad8536469f9563015daf15f2622cca77d3ea859ffcad9",
+    "bytes": 5757
+  },
+  "every_operation_requires_exact_controller_plan": true,
+  "every_operation_requires_real_original4_FINAL": true,
+  "installation_and_first_use_adoption_evidence": "Original5 records separately; no self-referential final receipt hash inside the Current after-image",
+  "not_covered": [
+    "direct shell/apply_patch or same-user code editing",
+    "Drive and other raw write tools",
+    "market report production or fixed investment entry",
+    "cross-file simultaneous visibility or power-loss atomicity"
+  ],
+  "formal_release": false,
+  "trade": false,
+  "new_services": false
+}
