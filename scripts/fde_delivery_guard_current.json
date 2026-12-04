@@ -9,8 +9,8 @@
     },
     {
       "path": "G:\\我的云端硬盘\\AI_Investment_System\\scripts\\fde_current_adoption.py",
-      "sha256": "30d262d7ffec0f50b5248bd543ef79d29ac9d27b07eaf94ec9b26ce339c4e1dd",
-      "bytes": 14659
+      "sha256": "104fbf7ad4dcd0b099a3dba1526580b40fc8e6f92359f2953512c39813c845b7",
+      "bytes": 20155
     },
     {
       "path": "G:\\我的云端硬盘\\AI_Investment_System\\scripts\\fde_current_entry.js",
@@ -45,5 +45,23 @@
   ],
   "formal_release": false,
   "trade": false,
-  "new_services": false
+  "new_services": false,
+  "current_adapter_allowed_pointers_by_purpose": {
+    "EXACT_CURRENT_FIELD_REPAIR": [
+      "/current_controller_governance_20261112/mandatory_at_segment_start/3/sha256",
+      "/current_controller_governance_20261112/mandatory_at_segment_start/3/bytes",
+      "/management_controls/fde_delivery_guard"
+    ],
+    "EXACT_READONLY_RESEARCH_CONTEXT": [
+      "/management_controls/active_work_id",
+      "/management_controls/allowed_task_types",
+      "/management_controls/task_type",
+      "/management_controls/purpose",
+      "/management_controls/allowed_actions",
+      "/management_controls/authority_path",
+      "/management_controls/authority_sha256",
+      "/management_controls/accepted_at",
+      "/management_controls/fde_delivery_guard"
+    ]
+  }
 }
